@@ -1,8 +1,8 @@
 {
   "formato": "ds-creative/catalogo",
   "versao": 1,
-  "sequencia": 4,
-  "gerado_em": "2026-12-15T10:52:16+00:00",
+  "sequencia": 5,
+  "gerado_em": "2026-12-15T11:12:26+00:00",
   "apps": [
     {
       "id": "dsaw",
@@ -43,6 +43,138 @@
         "macos": "DS.AW.app"
       },
       "icone": "https://raw.githubusercontent.com/VDuard/ds-creative-releases/main/icones/dsaw.png"
+    },
+    {
+      "id": "dshub",
+      "versoes": [
+        {
+          "versao": "0.2.0",
+          "canal": "estavel",
+          "data": "2026-12-15",
+          "notas": "- `publicacao/publicar_todos.py`: publica de uma vez a versão atual do DS Hub, DS ARCA, DS.AW e DS Disk Cleaner. Acha a pasta de cada projeto (guardada em `~/.dscreative/locais.json`), compara a versão do código com a do catálogo, encontra os instaladores daquela versão, mostra o plano e pergunta. Um Release por app e um só catálogo assinado no fim; se um app falhar, os outros seguem.\n- `--gerar` faz `git pull` e roda o gerador dos apps que ainda não têm instalador; `--apps`, `--canal beta`, `--forcar`, `--simular` e `--configurar`.\n- Instaladores de Mac sem a arquitetura no nome (ex.: `DS Disk Cleaner v1.2.0 Installer.pkg`) passam a ser publicados com a arquitetura do Mac que gerou, e não como \"universal\": um build Apple Silicon não é mais oferecido a Macs Intel.",
+          "arquivos": [
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "pkg",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dshub-v0.2.0/dshub-0.2.0-macos-arm64.pkg",
+              "tamanho": 37473497,
+              "sha256": "e4e5d219cc5b1ed8d60e37528a6cfdf2a9ea68d891bd745895b419d97b2dc7ed"
+            },
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "zip",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dshub-v0.2.0/dshub-0.2.0-macos-arm64.zip",
+              "tamanho": 37526745,
+              "sha256": "4c1f3c5deef565b360919555730a6febaa0de36a572fa60095718b2c3d0891a1"
+            }
+          ],
+          "minimo_sistema": {
+            "macos": "12.0"
+          },
+          "obrigatoria": false,
+          "retirada": false
+        }
+      ],
+      "nome": "DS Hub",
+      "nome_longo": "DS Hub · central dos apps DS Creative",
+      "resumo": "Instala, atualiza e controla as versões dos apps DS.",
+      "descricao": "Catálogo dos apps, atualizações, volta de versão, licenças e privacidade.",
+      "categoria": "Sistema",
+      "cor": "#C6F432",
+      "licenca": "gratis",
+      "identificadores": {
+        "macos": "com.dscreative.dshub"
+      },
+      "nome_app": {
+        "macos": "DS Hub.app"
+      },
+      "icone": "https://raw.githubusercontent.com/VDuard/ds-creative-releases/main/icones/dshub.png"
+    },
+    {
+      "id": "dsarca",
+      "versoes": [
+        {
+          "versao": "1.8.0",
+          "canal": "estavel",
+          "data": "2026-12-15",
+          "notas": "- **Ajustes** num lugar separado da tela de trabalho:\n  - Mac: ⌘, ou menu DS ARCA › Ajustes… / Arquivo › Ajustes…\n  - Windows e Linux: Ctrl+, ou Arquivo › Configurações…\n  - Também abre pela engrenagem discreta no canto do cabeçalho. Tudo vale na hora.\n- **Sons** iguais aos do DS Disk Cleaner: Glass (concluído), Funk (atenção), Basso (erro) e Pop (informação: cartão detectado, leitura concluída, backup iniciado).\n  - Cada categoria liga e desliga em separado e tem botão Testar. No Mac dá para escolher outro som do sistema.\n  - O som toca mesmo se o macOS bloquear os avisos.\n  - Os avisos do sistema também podem ser desligados.\n- **Energia:** manter o computador acordado só no backup (padrão), com o app aberto ou nunca. Com o app aberto, você escolhe depois de quantos minutos sem atividade (cartão novo, leitura, backup ou uso do app) o computador volta a poder dormir.\n- **Inicialização:** abrir o DS ARCA ao ligar o computador, com opção de começar minimizado, vigiando os cartões.\n  - No Mac vira um Item de Início. No Windows entra na inicialização só do seu usuário.\n  - Não pede senha.\n- **Atalhos:** ⌘R/Ctrl+R lê o cartão, ⌘O/Ctrl+O escolhe o destino e ⌘E/Ctrl+E ejeta.",
+          "arquivos": [
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "pkg",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dsarca-v1.8.0/dsarca-1.8.0-macos-arm64.pkg",
+              "tamanho": 19669957,
+              "sha256": "d26bc8c7c4b0896046eb8833a3eec0f9249f1f31d61c421ca822a3b1812b1d5f"
+            }
+          ],
+          "minimo_sistema": {
+            "macos": "11.0"
+          },
+          "obrigatoria": false,
+          "retirada": false
+        }
+      ],
+      "nome": "DS ARCA",
+      "nome_longo": "DS ARCA · Card Backup & Verification",
+      "resumo": "Backup de cartões com conferência arquivo por arquivo.",
+      "descricao": "Lê o cartão, separa por câmera e por sessão, copia com SHA-256, relê cada arquivo do disco e só libera o cartão quando tudo bate. Feito para eventos.",
+      "categoria": "Foto e vídeo",
+      "cor": "#96FF00",
+      "licenca": "paga",
+      "identificadores": {
+        "macos": "com.duardsena.dsarca",
+        "windows": "{6B3E8E2A-5C1F-4E7B-9A3D-DA5A0C1B2E31}",
+        "linux": "ds-arca"
+      },
+      "nome_app": {
+        "macos": "DS ARCA.app",
+        "windows": "DS ARCA",
+        "linux": "ds-arca"
+      },
+      "icone": "https://raw.githubusercontent.com/VDuard/ds-creative-releases/main/icones/dsarca.png"
+    },
+    {
+      "id": "dsdiskcleaner",
+      "versoes": [
+        {
+          "versao": "1.2.0",
+          "canal": "estavel",
+          "data": "2026-12-15",
+          "notas": "### Adicionado\n- Centro de atividade: janela de progresso presa à janela principal, com \"Continuar em segundo plano\" e \"Cancelar\".\n- Status da tarefa no cabeçalho, com anel de progresso. Clicar nele reabre a janela de progresso.\n- Ícone na barra de menus do macOS, com o andamento e um menu para abrir o app ou cancelar a tarefa.\n- Notificações do sistema ao terminar backups, ejeções e tarefas longas, com som de sucesso, aviso ou erro.\n- Versão no nome do instalador: `DS Disk Cleaner vX.Y.Z Installer.pkg`.\n- Exclusões podem ser canceladas entre um item e outro.\n\n### Corrigido\n- \"Enviar para Backup\" na visualização em Colunas enviava também as pastas do caminho. Agora vai só a pasta atual (ou os itens marcados nela).\n- Itens já cobertos por uma pasta da lista de backup não entram duplicados.",
+          "arquivos": [
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "pkg",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dsdiskcleaner-v1.2.0/dsdiskcleaner-1.2.0-macos-arm64.pkg",
+              "tamanho": 39603514,
+              "sha256": "8135bf03b3d036d1acd66e612624f4edb9c44b5a27f92a14b20b1d9c4ef6ec7b"
+            }
+          ],
+          "minimo_sistema": {
+            "macos": "12.0"
+          },
+          "obrigatoria": false,
+          "retirada": false
+        }
+      ],
+      "nome": "DS Disk Cleaner",
+      "nome_longo": "DS Disk Cleaner",
+      "resumo": "Espaço, arquivos, backup conferido e limpeza dos discos externos.",
+      "descricao": "Painel de espaço, navegador com as tags do Finder, Quick Look, backup com conferência por hash e recibo nos dois discos, e exclusão com camadas de segurança.",
+      "categoria": "Discos",
+      "cor": "#C6F432",
+      "licenca": "paga",
+      "identificadores": {
+        "macos": "com.duardsenafilms.dsdiskcleaner"
+      },
+      "nome_app": {
+        "macos": "DS Disk Cleaner.app"
+      },
+      "icone": "https://raw.githubusercontent.com/VDuard/ds-creative-releases/main/icones/dsdiskcleaner.png"
     }
   ]
 }
