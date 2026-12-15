@@ -1,8 +1,8 @@
 {
   "formato": "ds-creative/catalogo",
   "versao": 1,
-  "sequencia": 5,
-  "gerado_em": "2026-12-15T11:12:26+00:00",
+  "sequencia": 6,
+  "gerado_em": "2026-12-15T11:15:46+00:00",
   "apps": [
     {
       "id": "dsaw",
@@ -47,6 +47,35 @@
     {
       "id": "dshub",
       "versoes": [
+        {
+          "versao": "0.2.1",
+          "canal": "estavel",
+          "data": "2026-12-15",
+          "notas": "- Corrigido \"Catálogo recusado\" logo depois de publicar: o cache do GitHub guarda o catálogo e a assinatura separadamente por até 5 minutos e podia entregar um novo com o outro velho. O hub agora busca os dois pelo último commit do repositório de releases (sempre do mesmo momento) e, se ainda assim não conferirem, tenta mais uma vez antes de recusar.",
+          "arquivos": [
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "pkg",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dshub-v0.2.1/dshub-0.2.1-macos-arm64.pkg",
+              "tamanho": 37478296,
+              "sha256": "d099b721cec92701a3be634f6069e5f5cbe3b184f8cd8227414f217cb7fd2281"
+            },
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "zip",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dshub-v0.2.1/dshub-0.2.1-macos-arm64.zip",
+              "tamanho": 37528840,
+              "sha256": "3f20a26f1fdaaf2d3e7a7ea12818137869e3fc0663538c290321389721084aab"
+            }
+          ],
+          "minimo_sistema": {
+            "macos": "12.0"
+          },
+          "obrigatoria": false,
+          "retirada": false
+        },
         {
           "versao": "0.2.0",
           "canal": "estavel",
