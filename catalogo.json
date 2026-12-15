@@ -1,0 +1,48 @@
+{
+  "formato": "ds-creative/catalogo",
+  "versao": 1,
+  "sequencia": 1,
+  "gerado_em": "2026-12-15T09:53:03+00:00",
+  "apps": [
+    {
+      "id": "dsaw",
+      "versoes": [
+        {
+          "versao": "0.7.0",
+          "canal": "estavel",
+          "data": "2026-12-15",
+          "notas": "- **Redução de ruído** por faixa (Ações › Redução de ruído…, ⇧⌘R, botão NR da faixa ou botão direito no cabeçalho). Gate espectral com o mesmo método do modo estacionário do noisereduce, reescrito para funcionar em blocos fixos no tempo: o que se ouve na reprodução é idêntico, amostra por amostra, ao que sai na exportação, sem atraso entre faixas. Amostra do ruído pelo trecho entre entrada e saída ou automática (partes mais silenciosas do take). Ajustes de intensidade e limiar. Correção em relação à biblioteca: não atenua mais o grave abaixo de ~500 Hz.\n- Botão NR em cada faixa liga e desliga na hora, para comparar antes e depois; verde no texto quando há perfil pronto. A redução fica salva no projeto (.dsaw) e entra na exportação (faixas e master).\n- Janela do marcador: a cor escolhida fica num quadro mais claro com anel branco, e o nome da cor aparece ao lado. Responde no clique e aceita as setas do teclado.\n- Cabeçalho das faixas mais largo (nomes não cortam mais com os botões M, S e NR).",
+          "arquivos": [
+            {
+              "sistema": "macos",
+              "arquitetura": "arm64",
+              "tipo": "zip",
+              "url": "https://github.com/VDuard/ds-creative-releases/releases/download/dsaw-v0.7.0/dsaw-0.7.0-macos-arm64.zip",
+              "tamanho": 46443528,
+              "sha256": "7d6e91a5607e57400aaa93d2b62e7c6141d6e388d3d7205f005ac942f8548af4"
+            }
+          ],
+          "minimo_sistema": {
+            "macos": "12.0"
+          },
+          "obrigatoria": false,
+          "retirada": false
+        }
+      ],
+      "nome": "DS.AW",
+      "nome_longo": "DS Áudio Workstation",
+      "resumo": "Takes dos gravadores Zoom Essential num mixer multipista.",
+      "descricao": "Abre os takes do H1e, H4e e H6e, separa as faixas, lê marcadores e metadados, reduz ruído, normaliza e exporta para DAWs e editores de vídeo com os marcadores.",
+      "categoria": "Áudio",
+      "cor": "#C6F432",
+      "licenca": "paga",
+      "identificadores": {
+        "macos": "com.dscreative.dsaw"
+      },
+      "nome_app": {
+        "macos": "DS.AW.app"
+      },
+      "icone": "https://raw.githubusercontent.com/VDuard/ds-creative-releases/main/icones/dsaw.png"
+    }
+  ]
+}
